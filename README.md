@@ -22,8 +22,8 @@ Mi objetivo actual es seguir creciendo como Desarrollador de Software mientras a
 
 | Proyecto | Descripción |
 |----------|-------------|
-| **[FreezerGuard](https://github.com/MatiasParente/FreezerGuard)** | Sistema de monitoreo y control de temperatura para cámaras frigoríficas / freezers con alertas en tiempo real. *(Ajusta esta descripción según lo que hace exactamente)* |
-| **[EXHUME](https://github.com/Jhonch1s/exhume.edu)** | *Dungeon crawler* táctico isométrico por turnos de fantasía oscura desarrollado en **Godot**, inspirado en el micro-RPG de mesa homónimo. |
+| **[FreezerGuard](https://github.com/MatiasParente/FreezerGuard)** |  Sistema de monitoreo automatizado para controlar la temperatura y el estado operativo del freezer de uso biomédico ubicado en el laboratorio de UTEC Paysandú. |
+| **[EXHUME](https://github.com/Jhonch1s/exhume.edu)** | *Dungeon crawler* táctico isométrico por turnos de fantasía oscura desarrollado en **Godot**, inspirado en el micro-RPG de mesa de Irvin Morales. |
 | **[One Thread](https://github.com/MatiasParente/one-thread)** | Plataforma de gestión de comunicaciones impulsada por IA para PyMEs, desarrollada con Laravel, React, Gemini y n8n. |
 | **[Forest Access](https://github.com/Jhonch1s/forest_access_front)** | Plataforma empresarial de gestión forestal desarrollada para un cliente real utilizando Spring Boot y React. |
 | **[Sistema Controladores](https://github.com/MatiasParente/SistemaControladores)** | Plataforma de gestión empresarial desarrollada durante mi pasantía en Fritz utilizando Laravel y React. |
